@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO-LIST</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="storage-warning" role="alert" class="storage-warning" hidden></div>
+
+  <div class="container">
+    <header class="app-header">
+      <h1 class="app-title">TODO-LIST</h1>
+    </header>
+
+    <main class="app-main">
+      <section class="create-section" aria-labelledby="create-heading">
+        <h2 id="create-heading" class="section-heading">Nova Tarefa</h2>
+        <div id="form-mount"></div>
+      </section>
+
+      <nav id="filter-mount" aria-label="Filtrar por projeto"></nav>
+
+      <section class="tasks-section" aria-labelledby="tasks-heading">
+        <h2 id="tasks-heading" class="section-heading">Tarefas Ativas</h2>
+        <div id="list-mount"></div>
+      </section>
+
+      <section class="history-section" aria-labelledby="history-heading">
+        <h2 id="history-heading" class="section-heading">Histórico</h2>
+        <div id="history-mount"></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

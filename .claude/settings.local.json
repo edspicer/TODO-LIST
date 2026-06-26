@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"g:/Programação/Visual Studio Code/TODO-LIST/specs/001-todo-list-app/checklists\")",
+      "Bash(powershell -Command \".specify/scripts/powershell/setup-plan.ps1 -Json\")",
+      "Bash(powershell -Command \".specify/scripts/powershell/check-prerequisites.ps1 -Json -PathsOnly\")",
+      "Bash(powershell -Command \".specify/scripts/powershell/setup-tasks.ps1 -Json\")",
+      "Bash(powershell -Command \".specify/scripts/powershell/check-prerequisites.ps1 -Json -RequireTasks -IncludeTasks\")",
+      "Bash(powershell -Command \"Select-String -Path 'specs/001-todo-list-app/tasks.md' -Pattern '\\\\- \\\\[ \\\\]' | Measure-Object | Select-Object -ExpandProperty Count\")"
+    ],
+    "additionalDirectories": [
+      "g:\\Programação\\Visual Studio Code\\TODO-LIST\\specs\\001-todo-list-app"
+    ]
+  }
+}
