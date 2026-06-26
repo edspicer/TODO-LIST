@@ -6,7 +6,11 @@
       "Bash(powershell -Command \".specify/scripts/powershell/check-prerequisites.ps1 -Json -PathsOnly\")",
       "Bash(powershell -Command \".specify/scripts/powershell/setup-tasks.ps1 -Json\")",
       "Bash(powershell -Command \".specify/scripts/powershell/check-prerequisites.ps1 -Json -RequireTasks -IncludeTasks\")",
-      "Bash(powershell -Command \"Select-String -Path 'specs/001-todo-list-app/tasks.md' -Pattern '\\\\- \\\\[ \\\\]' | Measure-Object | Select-Object -ExpandProperty Count\")"
+      "Bash(powershell -Command \"Select-String -Path 'specs/001-todo-list-app/tasks.md' -Pattern '\\\\- \\\\[ \\\\]' | Measure-Object | Select-Object -ExpandProperty Count\")",
+      "WebFetch(domain:www.youtube.com)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:rogermattos.substack.com)"
     ],
     "additionalDirectories": [
       "g:\\Programação\\Visual Studio Code\\TODO-LIST\\specs\\001-todo-list-app"
